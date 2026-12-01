@@ -1,6 +1,0 @@
-c Entity Provenance: Meridian_Global_Holdings_UK
-c Witness Assignment: x1=True (rev>1M), x2=False (rev>=50M), x3=True (claims_rd), x4=True (subcontracted)
-c Invariant Violated: (-x3 OR x2) AND (-x3 OR -x4)
-c Add-Only DRAT Refutation Certificate:
--3 0
-0
