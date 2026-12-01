@@ -1,0 +1,38 @@
+{
+  "entity_col": "entity_id",
+  "time_col": "year",
+  "predicates": [
+    {
+      "var": 1,
+      "name": "revenue_above_1m",
+      "col": "revenue_gbp",
+      "op": ">",
+      "threshold": 1000000
+    },
+    {
+      "var": 2,
+      "name": "is_sme_scale",
+      "col": "revenue_gbp",
+      "op": "<",
+      "threshold": 50000000
+    },
+    {
+      "var": 3,
+      "name": "claims_sme_rd_relief",
+      "col": "rd_claim_gbp",
+      "op": ">",
+      "threshold": 0
+    },
+    {
+      "var": 4,
+      "name": "subcontracted_by_large",
+      "col": "subcontracted_by_large_corp",
+      "op": "==",
+      "threshold": 1
+    }
+  ],
+  "invariant_clauses": [
+    [-3, 2],
+    [-3, -4]
+  ]
+}
