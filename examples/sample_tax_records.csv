@@ -1,6 +1,0 @@
-entity_id,year,revenue_gbp,rd_claim_gbp,subcontracted_by_large_corp,reporting_consistency,cross_source_agreement,synthetic_variance_ratio
-Midlands_Precision_Engineering_Ltd,2024,4200000,310000,0,0.91,0.89,0.02
-Midlands_Precision_Engineering_Ltd,2025,4550000,340000,0,0.92,0.90,0.01
-Meridian_Global_Holdings_UK,2024,85000000,1200000,1,0.75,0.80,0.05
-Meridian_Global_Holdings_UK,2025,91000000,1450000,1,0.72,0.78,0.08
-Vortex_Digital_Arbitrage_Ltd,2025,3900000,330000,0,0.22,0.25,0.62
