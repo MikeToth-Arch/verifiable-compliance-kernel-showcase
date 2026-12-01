@@ -1,0 +1,65 @@
+{
+  "audit_mode": "shadow_non_blocking",
+  "engine_version": "5.9.8",
+  "entities": {
+    "Midlands_Precision_Engineering_Ltd": {
+      "provenance_id": "Midlands_Precision_Engineering_Ltd",
+      "static_rule_gate": {
+        "status": "PASS",
+        "verdict": "SAT",
+        "witness_assignment": [1, 2, 3, -4],
+        "failed_clauses": []
+      },
+      "longitudinal_integrity_gate": {
+        "verdict": "consistent_trajectory",
+        "drift_flag": false,
+        "observations_evaluated": 2
+      },
+      "telemetry": {
+        "coherence": 1.0,
+        "state": "verified_coherent",
+        "attractor_basin": "coherent_basin"
+      }
+    },
+    "Meridian_Global_Holdings_UK": {
+      "provenance_id": "Meridian_Global_Holdings_UK",
+      "static_rule_gate": {
+        "status": "FAIL",
+        "verdict": "UNSAT",
+        "witness_assignment": [1, -2, 3, 4],
+        "failed_clauses":,
+        "proof_artifact": "outputs/meridian_unsat_proof.drat",
+        "proof_verification": "UNSAT verified via strict add-only DRAT."
+      },
+      "longitudinal_integrity_gate": {
+        "verdict": "blocked_at_static_gate",
+        "drift_flag": null
+      },
+      "telemetry": {
+        "coherence": 0.0,
+        "state": "conflict_detected",
+        "attractor_basin": "unsat_conflict_well"
+      }
+    },
+    "Vortex_Digital_Arbitrage_Ltd": {
+      "provenance_id": "Vortex_Digital_Arbitrage_Ltd",
+      "static_rule_gate": {
+        "status": "PASS",
+        "verdict": "SAT",
+        "witness_assignment": [1, 2, 3, -4],
+        "failed_clauses": []
+      },
+      "longitudinal_integrity_gate": {
+        "verdict": "high_synthetic_drift",
+        "drift_flag": true,
+        "observations_evaluated": 1,
+        "anomaly_summary": "Elevated synthetic variance ratio (0.62) with low cross-source agreement (0.25)."
+      },
+      "telemetry": {
+        "coherence": 0.0,
+        "state": "anomaly_detected",
+        "attractor_basin": "drift_outlier_basin"
+      }
+    }
+  }
+}
